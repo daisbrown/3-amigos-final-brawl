@@ -19,6 +19,7 @@ Welcome to **3 AMIGOS: FINAL BRAWL**! Here is everything you need to fork the re
    - **Blender MCP (Connects AI agents directly to Blender):** https://github.com/ahujasid/blender-mcp
    - **Image-to-3D (turn our 2D PNGs in `public/assets/renders/` into real textured `.glb` meshes):** https://www.meshy.ai or https://www.tripo3d.ai
    - **Mixamo (Free humanoid auto-rigging + Walk/Punch/Kick/Karate animations):** https://www.mixamo.com
+   - **Bloodshot (Code-first 2D motion graphics, GPU shaders, MetalRT 3D & BS.1770-4 audio studio in Blood):** https://github.com/anomalyco/bloodshot (`brew install anomalyco/tap/bloodshot`)
    - **ComfyUI (Local 2D Sprite Sheet Generator on RTX 3060 12GB):** https://github.com/comfyanonymous/ComfyUI (with SDXL / Illustrious cel-shaded comic checkpoints)
 
 ---
