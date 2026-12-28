@@ -14,8 +14,12 @@ Welcome to **3 AMIGOS: FINAL BRAWL**! Here is everything you need to fork the re
      ```bash
      npm install -g opencode-ai
      ```
-5. *(Optional — for generating new 2D cartoon sprite sheets locally on your RTX 3060 12GB):*
-   - **ComfyUI:** https://github.com/comfyanonymous/ComfyUI (with SDXL / Pony / Illustrious cel-shaded comic checkpoints)
+5. **3D & Sprite Creation Tools (Optional — for rendering new 2D sprite frames or 3D models on your RTX 3060):**
+   - **Blender (Free, 5.x recommended):** https://www.blender.org/download/ — works directly with our cel-shaded sprite batch renderer (`scripts/blender_render_sprites.py`) and street backdrop renderer (`scripts/blender_render_stage.py`).
+   - **Blender MCP (Connects AI agents directly to Blender):** https://github.com/ahujasid/blender-mcp
+   - **Image-to-3D (turn our 2D PNGs in `public/assets/renders/` into real textured `.glb` meshes):** https://www.meshy.ai or https://www.tripo3d.ai
+   - **Mixamo (Free humanoid auto-rigging + Walk/Punch/Kick/Karate animations):** https://www.mixamo.com
+   - **ComfyUI (Local 2D Sprite Sheet Generator on RTX 3060 12GB):** https://github.com/comfyanonymous/ComfyUI (with SDXL / Illustrious cel-shaded comic checkpoints)
 
 ---
 
