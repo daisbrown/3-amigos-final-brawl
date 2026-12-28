@@ -1,0 +1,21 @@
+To: lotsa.loven@gmail.com
+Subject: 3 Amigos: Final Brawl — Artist Reference Folder & Brief
+
+Hey!
+
+Thank you so much for offering to help with the art for our retro Final Fight-style game, "3 Amigos: Final Brawl"!
+
+I put together a dedicated folder on GitHub with all the current cartoon art we have so far, plus a super clear, plain-English Artist Brief showing what's already done and the priority key poses we need next (for P8, Mike, Skip, and their 3 Ultra forms — Superman, Pirate riding a giant Parrot, and Black Batman Karate):
+
+- Artist Handoff Folder (visual overview + existing art):
+  https://github.com/daisbrown/3-amigos-final-brawl/tree/main/artist-handoff
+
+- Full Artist Brief (canvas specs, key poses checklist & 30-40 frame guide):
+  https://github.com/daisbrown/3-amigos-final-brawl/blob/main/artist-handoff/ARTIST_BRIEF.md
+
+- Gameplay Clip Preview:
+  https://github.com/daisbrown/3-amigos-final-brawl/blob/main/docs/gameplay.mp4
+
+I kept our real face photos out of the public GitHub repo for privacy — I'm attaching the 3 real photos of P8, Mike, and Skip directly to this email for likeness reference!
+
+No rush at all, and please let me know if you have any questions about the poses, sizing, or vibe. Thanks again!
