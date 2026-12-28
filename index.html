@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3 AMIGOS: FINAL BRAWL — Three.js Street Brawler</title>
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Character Select Screen -->
+    <div id="select-screen" class="overlay-screen">
+      <div class="arcade-header">
+        <div class="arcade-kicker">SNES-STYLE 3D STREET BRAWLER</div>
+        <h1 class="arcade-title">3 AMIGOS: <span>FINAL BRAWL</span></h1>
+        <p class="arcade-sub">Pick your lead fighter — swap between all 3 Amigos anytime with [1] [2] [3] or [TAB]!</p>
+      </div>
+
+      <div id="roster-grid" class="roster-grid"></div>
+
+      <div class="select-footer">
+        <button id="start-btn" class="fight-btn">INSERT COIN — FIGHT!</button>
+        <div class="controls-preview">
+          <span><b>Move:</b> WASD / Arrows</span>
+          <span><b>3-Hit Punch:</b> J / Z</span>
+          <span><b>2-Hit Kick:</b> K / X</span>
+          <span><b>Jump / Fly-Kick:</b> Space + J/K</span>
+          <span><b>Block:</b> H / Shift</span>
+          <span><b>Grab &amp; Throw:</b> G</span>
+          <span><b>ULTRA:</b> U / Enter</span>
+          <span><b>Test Ready:</b> T</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-Game Arcade HUD -->
+    <div id="hud" class="hud hidden">
+      <div class="hud-top">
+        <!-- Player Panel -->
+        <div class="player-panel">
+          <div class="active-fighter-row">
+            <img id="active-portrait" class="hud-portrait" src="" alt="Active Fighter" />
+            <div class="bars-col">
+              <div class="name-row">
+                <span id="active-name" class="fighter-name">P8</span>
+                <span id="active-hp-text" class="hp-text">130 / 130</span>
+              </div>
+              <div class="hp-bar-track">
+                <div id="active-hp-fill" class="hp-bar-fill"></div>
+              </div>
+              <div class="ultra-bar-track">
+                <div id="ultra-bar-fill" class="ultra-bar-fill"></div>
+                <span id="ultra-status-text" class="ultra-status-text">COOLDOWN 3:00</span>
+              </div>
+              <div class="guard-bar-track">
+                <div id="guard-bar-fill" class="guard-bar-fill"></div>
+                <span id="guard-status-text" class="guard-status-text">GUARD 100%</span>
+              </div>
+            </div>
+          </div>
+          <div id="bench-slots" class="bench-slots"></div>
+        </div>
+
+        <!-- Center Score & Wave -->
+        <div class="center-panel">
+          <div class="score-label">SCORE</div>
+          <div id="score-val" class="score-val">000000</div>
+          <div id="wave-val" class="wave-val">ZONE 1/4</div>
+          <div id="combo-badge" class="combo-badge">2 HITS!</div>
+        </div>
+
+        <!-- Right Enemy Health + Quick Controls -->
+        <div class="right-panel">
+          <div class="utility-btns">
+            <button id="test-ultra-btn" class="util-btn gold">[T] READY ULTRAS</button>
+            <button id="mute-btn" class="util-btn">SOUND: ON</button>
+          </div>
+          <div id="enemy-hud" class="enemy-hud">
+            <div id="enemy-name" class="enemy-name">AXEL PUNK</div>
+            <div class="enemy-hp-track">
+              <div id="enemy-hp-fill" class="enemy-hp-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flashing GO -> Arrow -->
+      <div id="go-arrow" class="go-arrow">GO &#10140;</div>
+
+      <!-- Boss Bar at Bottom -->
+      <div id="boss-hud" class="boss-hud">
+        <div id="boss-name" class="boss-name">BOSS: KINGPIN BRED</div>
+        <div class="boss-hp-track">
+          <div id="boss-hp-fill" class="boss-hp-fill"></div>
+        </div>
+      </div>
+
+      <!-- Controls Strip -->
+      <div class="hud-bottom-strip">
+        WASD: Walk &bull; J: 3-Hit Punch &bull; K: Kick Combo &bull; Space+J/K: Jump Kick &bull; H/Shift: Block &bull; G: Grab/Throw &bull; U: ULTRA &bull; 1/2/3: Swap &bull; T: Ready Ultra
+      </div>
+    </div>
+
+    <!-- Parry Flash & Super Counter Prompt -->
+    <div id="parry-overlay" class="parry-overlay">
+      <div id="parry-title" class="parry-title">PARRY!</div>
+      <div id="parry-prompt" class="parry-prompt">PRESS [J] OR [K] — SUPER COUNTER PUNCH!</div>
+    </div>
+
+    <!-- Street Fighter Style Ultra Screen Flash Cut-In -->
+    <div id="ultra-flash-overlay" class="ultra-flash-overlay">
+      <div class="ultra-speedlines"></div>
+      <div class="ultra-cutin-banner">
+        <img id="ultra-banner-portrait" src="" alt="" />
+        <div class="ultra-banner-text">
+          <div id="ultra-banner-title" class="ultra-banner-title">SUPERMAN ULTRA!</div>
+          <div id="ultra-banner-sub" class="ultra-banner-sub">10 SECONDS INVINCIBLE!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Game Over / Victory Modal -->
+    <div id="end-modal" class="end-modal">
+      <div class="end-card">
+        <h2 id="end-title" class="end-title">STAGE CLEAR!</h2>
+        <p id="end-score" class="end-score">FINAL SCORE: 0</p>
+        <button id="replay-btn" class="fight-btn">PLAY AGAIN</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
